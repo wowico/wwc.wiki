@@ -1,0 +1,6 @@
+Calendar to schedule sessions
+
+date | time | room | topic
+---|---|---|---
+20.05.2016 | 10:00 - 12:30 | A2.2, room 1.27 | Cloud environment, GitHub, Git, markdown
+??.??.???? | ??:?? - ??:?? | ??.?, room ?.?? | ?
