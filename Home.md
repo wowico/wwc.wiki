@@ -1,4 +1,4 @@
-This is the wiki for the repo WwC Summer Term 2016.
+This is the wiki for the repo WwC Summer Term 2016 at Universität des Saarlandes.
 
 Here we will collect practical information about the sessions and the participants.
 
