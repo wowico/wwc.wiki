@@ -1,0 +1,5 @@
+Do you want to learn something in particular, do you have some skills you'd like to share? Fill in the table below and link to your GitHub profile.
+
+who | profile | want to learn | can show
+---|---|---|---
+josé | chozelinek | everything | a couple of things
