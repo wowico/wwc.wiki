@@ -4,4 +4,4 @@ Here we will collect practical information about the sessions and the participan
 
 See [calendar](calendar) to see/propose meetings.
 
-See participants to learn more about people willing to take part in WwC sessions.
+See [participants](participants) to learn more about people willing to take part in WwC sessions.
